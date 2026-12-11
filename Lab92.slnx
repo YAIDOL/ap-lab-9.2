@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64"/>
+    <Platform Name="x86"/>
+  </Configurations>
+  <Project Path="Formula/Formula.vcxproj" Id="cf91d25f-1b72-441f-aff3-2feb2d2c25bc"/>
+  <Project Path="AsciiMatrix/AsciiMatrix.vcxproj" Id="3937ee03-a105-4e52-bbb9-559870e74ce0"/>
+  <Project Path="UnitTest92/UnitTest92.vcxproj"/>
+</Solution>
